@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "YapLfLVtBYE=",
+  "success": true,
+  "projectFilePath": "D:\\毕设\\SmartCommunity.Core\\SmartCommunity.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\王明亮\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

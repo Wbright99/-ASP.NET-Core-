@@ -1,0 +1,17 @@
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\SmartCommunity.Service.csproj.AssemblyReference.cache
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\SmartCommunity.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\SmartCommunity.Service.AssemblyInfoInputs.cache
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\SmartCommunity.Service.AssemblyInfo.cs
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\SmartCommunity.Service.csproj.CoreCompileInputs.cache
+D:\毕设\SmartCommunity.Service\bin\Debug\net8.0\SmartCommunity.Service.deps.json
+D:\毕设\SmartCommunity.Service\bin\Debug\net8.0\SmartCommunity.Service.dll
+D:\毕设\SmartCommunity.Service\bin\Debug\net8.0\SmartCommunity.Service.pdb
+D:\毕设\SmartCommunity.Service\bin\Debug\net8.0\SmartCommunity.Core.dll
+D:\毕设\SmartCommunity.Service\bin\Debug\net8.0\SmartCommunity.Infrastructure.dll
+D:\毕设\SmartCommunity.Service\bin\Debug\net8.0\SmartCommunity.Core.pdb
+D:\毕设\SmartCommunity.Service\bin\Debug\net8.0\SmartCommunity.Infrastructure.pdb
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\SmartCom.C8CDF541.Up2Date
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\SmartCommunity.Service.dll
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\refint\SmartCommunity.Service.dll
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\SmartCommunity.Service.pdb
+D:\毕设\SmartCommunity.Service\obj\Debug\net8.0\ref\SmartCommunity.Service.dll

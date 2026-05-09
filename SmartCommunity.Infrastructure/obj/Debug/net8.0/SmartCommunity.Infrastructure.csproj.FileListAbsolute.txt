@@ -1,0 +1,17 @@
+D:\毕设\SmartCommunity.Infrastructure\bin\Debug\net8.0\SmartCommunity.Infrastructure.deps.json
+D:\毕设\SmartCommunity.Infrastructure\bin\Debug\net8.0\SmartCommunity.Infrastructure.runtimeconfig.json
+D:\毕设\SmartCommunity.Infrastructure\bin\Debug\net8.0\SmartCommunity.Infrastructure.dll
+D:\毕设\SmartCommunity.Infrastructure\bin\Debug\net8.0\SmartCommunity.Infrastructure.pdb
+D:\毕设\SmartCommunity.Infrastructure\bin\Debug\net8.0\SmartCommunity.Core.dll
+D:\毕设\SmartCommunity.Infrastructure\bin\Debug\net8.0\SmartCommunity.Core.pdb
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCommunity.Infrastructure.csproj.AssemblyReference.cache
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCommunity.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCommunity.Infrastructure.AssemblyInfoInputs.cache
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCommunity.Infrastructure.AssemblyInfo.cs
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCommunity.Infrastructure.csproj.CoreCompileInputs.cache
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCom.B6F871CA.Up2Date
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCommunity.Infrastructure.dll
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\refint\SmartCommunity.Infrastructure.dll
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCommunity.Infrastructure.pdb
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\SmartCommunity.Infrastructure.genruntimeconfig.cache
+D:\毕设\SmartCommunity.Infrastructure\obj\Debug\net8.0\ref\SmartCommunity.Infrastructure.dll

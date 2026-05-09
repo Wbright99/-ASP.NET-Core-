@@ -1,0 +1,12 @@
+D:\毕设\SmartCommunity.Core\bin\Debug\net8.0\SmartCommunity.Core.deps.json
+D:\毕设\SmartCommunity.Core\bin\Debug\net8.0\SmartCommunity.Core.dll
+D:\毕设\SmartCommunity.Core\bin\Debug\net8.0\SmartCommunity.Core.pdb
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\SmartCommunity.Core.csproj.AssemblyReference.cache
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\SmartCommunity.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\SmartCommunity.Core.AssemblyInfoInputs.cache
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\SmartCommunity.Core.AssemblyInfo.cs
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\SmartCommunity.Core.csproj.CoreCompileInputs.cache
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\SmartCommunity.Core.dll
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\refint\SmartCommunity.Core.dll
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\SmartCommunity.Core.pdb
+D:\毕设\SmartCommunity.Core\obj\Debug\net8.0\ref\SmartCommunity.Core.dll

@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --version)",
+      "Bash(dotnet --list-sdks)",
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(dotnet add *)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet list *)",
+      "Bash(npm create *)",
+      "Bash(where npm *)",
+      "Bash(where node *)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs\")",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npx vue-tsc *)",
+      "Bash(npm run *)",
+      "Bash(taskkill //F //IM SmartCommunity.API.exe)",
+      "Bash(taskkill //F //IM dotnet.exe)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/dotnet\")",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(dotnet run *)"
+    ]
+  }
+}
